@@ -1,8 +1,7 @@
 <script setup>
-import HeaderComponent from '../components/HeaderComponent.vue';
 
 </script>
 <template>
-    <HeaderComponent></HeaderComponent>
-    <RouterView></RouterView>
+  
+    <router-view></router-view>
 </template>

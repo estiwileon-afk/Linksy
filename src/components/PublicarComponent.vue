@@ -10,6 +10,7 @@ const cantidadLetras = computed(() => {
     }
     return comentario.value.length
 })
+
 </script>
 <template>
     <div class="flex flex-col w-[60%] h-max shadow-lg bg-white rounded-xl p-8 self-center justify-between gap-5">
@@ -26,7 +27,7 @@ const cantidadLetras = computed(() => {
             
             <div class="flex gap-4 items-center">
                 <p class="font-semibold text-slate-700">{{cantidadLetras}}/100</p>
-                <BotonComponent @click="comentario = ''" class="px-4 h-auto py-2 ">Publicar</BotonComponent>
+                <BotonComponent @click="comentario = ''" class="px-4 h-auto py-2 text-white">Publicar</BotonComponent>
             </div>
         </div>
     </div>
